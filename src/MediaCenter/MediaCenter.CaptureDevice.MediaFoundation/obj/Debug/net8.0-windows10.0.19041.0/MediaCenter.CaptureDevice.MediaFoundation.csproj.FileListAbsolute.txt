@@ -1,0 +1,15 @@
+C:\Repos\MediaCenter4k\src\MediaCenter\MediaCenter.CaptureDevice.MediaFoundation\bin\Debug\net8.0-windows10.0.19041.0\MediaCenter.CaptureDevice.MediaFoundation.deps.json
+C:\Repos\MediaCenter4k\src\MediaCenter\MediaCenter.CaptureDevice.MediaFoundation\bin\Debug\net8.0-windows10.0.19041.0\MediaCenter.CaptureDevice.MediaFoundation.dll
+C:\Repos\MediaCenter4k\src\MediaCenter\MediaCenter.CaptureDevice.MediaFoundation\bin\Debug\net8.0-windows10.0.19041.0\MediaCenter.CaptureDevice.MediaFoundation.pdb
+C:\Repos\MediaCenter4k\src\MediaCenter\MediaCenter.CaptureDevice.MediaFoundation\bin\Debug\net8.0-windows10.0.19041.0\MediaCenter.Abstractions.dll
+C:\Repos\MediaCenter4k\src\MediaCenter\MediaCenter.CaptureDevice.MediaFoundation\bin\Debug\net8.0-windows10.0.19041.0\MediaCenter.Abstractions.pdb
+C:\Repos\MediaCenter4k\src\MediaCenter\MediaCenter.CaptureDevice.MediaFoundation\obj\Debug\net8.0-windows10.0.19041.0\MediaCenter.CaptureDevice.MediaFoundation.csproj.AssemblyReference.cache
+C:\Repos\MediaCenter4k\src\MediaCenter\MediaCenter.CaptureDevice.MediaFoundation\obj\Debug\net8.0-windows10.0.19041.0\MediaCenter.CaptureDevice.MediaFoundation.GeneratedMSBuildEditorConfig.editorconfig
+C:\Repos\MediaCenter4k\src\MediaCenter\MediaCenter.CaptureDevice.MediaFoundation\obj\Debug\net8.0-windows10.0.19041.0\MediaCenter.CaptureDevice.MediaFoundation.AssemblyInfoInputs.cache
+C:\Repos\MediaCenter4k\src\MediaCenter\MediaCenter.CaptureDevice.MediaFoundation\obj\Debug\net8.0-windows10.0.19041.0\MediaCenter.CaptureDevice.MediaFoundation.AssemblyInfo.cs
+C:\Repos\MediaCenter4k\src\MediaCenter\MediaCenter.CaptureDevice.MediaFoundation\obj\Debug\net8.0-windows10.0.19041.0\MediaCenter.CaptureDevice.MediaFoundation.csproj.CoreCompileInputs.cache
+C:\Repos\MediaCenter4k\src\MediaCenter\MediaCenter.CaptureDevice.MediaFoundation\obj\Debug\net8.0-windows10.0.19041.0\MediaCen.55AD03B6.Up2Date
+C:\Repos\MediaCenter4k\src\MediaCenter\MediaCenter.CaptureDevice.MediaFoundation\obj\Debug\net8.0-windows10.0.19041.0\MediaCenter.CaptureDevice.MediaFoundation.dll
+C:\Repos\MediaCenter4k\src\MediaCenter\MediaCenter.CaptureDevice.MediaFoundation\obj\Debug\net8.0-windows10.0.19041.0\refint\MediaCenter.CaptureDevice.MediaFoundation.dll
+C:\Repos\MediaCenter4k\src\MediaCenter\MediaCenter.CaptureDevice.MediaFoundation\obj\Debug\net8.0-windows10.0.19041.0\MediaCenter.CaptureDevice.MediaFoundation.pdb
+C:\Repos\MediaCenter4k\src\MediaCenter\MediaCenter.CaptureDevice.MediaFoundation\obj\Debug\net8.0-windows10.0.19041.0\ref\MediaCenter.CaptureDevice.MediaFoundation.dll

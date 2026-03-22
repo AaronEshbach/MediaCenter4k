@@ -1,0 +1,11 @@
+C:\Repos\MediaCenter4k\src\MediaCenter\MediaCenter.Abstractions\bin\Debug\net8.0-windows10.0.19041.0\MediaCenter.Abstractions.deps.json
+C:\Repos\MediaCenter4k\src\MediaCenter\MediaCenter.Abstractions\bin\Debug\net8.0-windows10.0.19041.0\MediaCenter.Abstractions.dll
+C:\Repos\MediaCenter4k\src\MediaCenter\MediaCenter.Abstractions\bin\Debug\net8.0-windows10.0.19041.0\MediaCenter.Abstractions.pdb
+C:\Repos\MediaCenter4k\src\MediaCenter\MediaCenter.Abstractions\obj\Debug\net8.0-windows10.0.19041.0\MediaCenter.Abstractions.GeneratedMSBuildEditorConfig.editorconfig
+C:\Repos\MediaCenter4k\src\MediaCenter\MediaCenter.Abstractions\obj\Debug\net8.0-windows10.0.19041.0\MediaCenter.Abstractions.AssemblyInfoInputs.cache
+C:\Repos\MediaCenter4k\src\MediaCenter\MediaCenter.Abstractions\obj\Debug\net8.0-windows10.0.19041.0\MediaCenter.Abstractions.AssemblyInfo.cs
+C:\Repos\MediaCenter4k\src\MediaCenter\MediaCenter.Abstractions\obj\Debug\net8.0-windows10.0.19041.0\MediaCenter.Abstractions.csproj.CoreCompileInputs.cache
+C:\Repos\MediaCenter4k\src\MediaCenter\MediaCenter.Abstractions\obj\Debug\net8.0-windows10.0.19041.0\MediaCenter.Abstractions.dll
+C:\Repos\MediaCenter4k\src\MediaCenter\MediaCenter.Abstractions\obj\Debug\net8.0-windows10.0.19041.0\refint\MediaCenter.Abstractions.dll
+C:\Repos\MediaCenter4k\src\MediaCenter\MediaCenter.Abstractions\obj\Debug\net8.0-windows10.0.19041.0\MediaCenter.Abstractions.pdb
+C:\Repos\MediaCenter4k\src\MediaCenter\MediaCenter.Abstractions\obj\Debug\net8.0-windows10.0.19041.0\ref\MediaCenter.Abstractions.dll

@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "MediaCenter.UI (Package)": {
+      "commandName": "MsixPackage"
+    },
+    "MediaCenter.UI (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}

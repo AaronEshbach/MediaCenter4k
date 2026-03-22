@@ -1,0 +1,1 @@
+C:\Repos\MediaCenter4k\src\MediaCenter\MediaCenter.UI\MediaCenter.UI.csproj;x64

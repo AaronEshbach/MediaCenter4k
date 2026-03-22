@@ -1,0 +1,15 @@
+C:\Repos\MediaCenter4k\src\MediaCenter\MediaCenter.StreamingDevice.Roku\bin\Debug\net8.0\MediaCenter.StreamingDevice.Roku.deps.json
+C:\Repos\MediaCenter4k\src\MediaCenter\MediaCenter.StreamingDevice.Roku\bin\Debug\net8.0\MediaCenter.StreamingDevice.Roku.dll
+C:\Repos\MediaCenter4k\src\MediaCenter\MediaCenter.StreamingDevice.Roku\bin\Debug\net8.0\MediaCenter.StreamingDevice.Roku.pdb
+C:\Repos\MediaCenter4k\src\MediaCenter\MediaCenter.StreamingDevice.Roku\bin\Debug\net8.0\MediaCenter.Abstractions.dll
+C:\Repos\MediaCenter4k\src\MediaCenter\MediaCenter.StreamingDevice.Roku\bin\Debug\net8.0\MediaCenter.Abstractions.pdb
+C:\Repos\MediaCenter4k\src\MediaCenter\MediaCenter.StreamingDevice.Roku\obj\Debug\net8.0\MediaCenter.StreamingDevice.Roku.csproj.AssemblyReference.cache
+C:\Repos\MediaCenter4k\src\MediaCenter\MediaCenter.StreamingDevice.Roku\obj\Debug\net8.0\MediaCenter.StreamingDevice.Roku.GeneratedMSBuildEditorConfig.editorconfig
+C:\Repos\MediaCenter4k\src\MediaCenter\MediaCenter.StreamingDevice.Roku\obj\Debug\net8.0\MediaCenter.StreamingDevice.Roku.AssemblyInfoInputs.cache
+C:\Repos\MediaCenter4k\src\MediaCenter\MediaCenter.StreamingDevice.Roku\obj\Debug\net8.0\MediaCenter.StreamingDevice.Roku.AssemblyInfo.cs
+C:\Repos\MediaCenter4k\src\MediaCenter\MediaCenter.StreamingDevice.Roku\obj\Debug\net8.0\MediaCenter.StreamingDevice.Roku.csproj.CoreCompileInputs.cache
+C:\Repos\MediaCenter4k\src\MediaCenter\MediaCenter.StreamingDevice.Roku\obj\Debug\net8.0\MediaCen.D92CE108.Up2Date
+C:\Repos\MediaCenter4k\src\MediaCenter\MediaCenter.StreamingDevice.Roku\obj\Debug\net8.0\MediaCenter.StreamingDevice.Roku.dll
+C:\Repos\MediaCenter4k\src\MediaCenter\MediaCenter.StreamingDevice.Roku\obj\Debug\net8.0\refint\MediaCenter.StreamingDevice.Roku.dll
+C:\Repos\MediaCenter4k\src\MediaCenter\MediaCenter.StreamingDevice.Roku\obj\Debug\net8.0\MediaCenter.StreamingDevice.Roku.pdb
+C:\Repos\MediaCenter4k\src\MediaCenter\MediaCenter.StreamingDevice.Roku\obj\Debug\net8.0\ref\MediaCenter.StreamingDevice.Roku.dll

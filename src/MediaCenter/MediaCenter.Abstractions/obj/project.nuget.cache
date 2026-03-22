@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "l0Qzc3M+MAU=",
+  "success": true,
+  "projectFilePath": "C:\\Repos\\MediaCenter4k\\src\\MediaCenter\\MediaCenter.Abstractions\\MediaCenter.Abstractions.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\aaron\\.nuget\\packages\\microsoft.windows.sdk.net.ref\\10.0.19041.57\\microsoft.windows.sdk.net.ref.10.0.19041.57.nupkg.sha512"
+  ],
+  "logs": []
+}
